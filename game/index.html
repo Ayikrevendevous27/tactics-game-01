@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberfall Tactics — turn-based tactics at the river ford</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    background: #10141f radial-gradient(1100px 620px at 50% 30%, #26314d 0%, #10141f 70%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Segoe UI", system-ui, sans-serif;
+  }
+  #wrap {
+    width: min(1280px, 100vw);
+    padding: 10px;
+  }
+  canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 14px;
+    box-shadow: 0 24px 70px rgba(0, 0, 0, 0.6), 0 0 0 1px rgba(255, 178, 107, 0.25);
+    background: #141b2a;
+  }
+  #foot {
+    color: #8fa2ba;
+    font-size: 13.5px;
+    text-align: center;
+    padding: 9px 4px 2px;
+  }
+  #foot strong { color: #ffd8a8; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="foot">
+    <strong>Emberfall Tactics</strong> — click a blue tile to move, hover a foe to preview damage, click to strike.
+    <strong>A</strong> attack · <strong>Q</strong> ability · <strong>Enter</strong> end turn · <strong>H</strong> help · <strong>M</strong> mute · <strong>R</strong> restart
+  </div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
